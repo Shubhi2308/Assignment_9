@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "userId": 1,
+      "id": "1",
+      "title": "sunt aut facere repellat provident occaecati excepturi",
+      "body": "architecto"
+    },
+    {
+      "userId": 1,
+      "id": "2",
+      "title": "qui est esse",
+      "body": "reiciendis\nqui aperiam non debitis possimus qui neque nisi nulla"
+    },
+    {
+      "userId": 1,
+      "id": "3",
+      "title": "ea molestias quasi exercitationem repellat qui ipsa sit aut",
+      "body": "et iusto sed quo"
+    },
+    {
+      "id": "4",
+      "userId": "2",
+      "title": "iusto sed quo",
+      "body": "aperiam non debitis"
+    }
+  ]
+}
